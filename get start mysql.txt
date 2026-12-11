@@ -1,0 +1,10 @@
+enter the my sql---
+[after set the path]
+*****mysql -u root   (#keep spacs between mysql and -u as and 
+-u root;
+https://www.youtube.com/watch?v=LUexXsF14Z0
+
+
+Karthik pdf
+
+composer require kartik-v/yii2-mpdf "dev-master" --ignore-platform-reqs --no-plugins
